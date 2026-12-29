@@ -1,10 +1,16 @@
 # atlas-081-fluidsynthplugin
 
-FluidSynth SoundFont2 wrapper plugin
+**Rank sampler** · Play SoundFont presets or a layered sample loop.
+
+![Atlas 081 Rank sampler CLAP editor with Tune, Upper, Body and Damp controls](docs/screenshot.png)
+
+[More in Samplers and loops](https://github.com/offlineartisan/gedk-atlas#samplers-and-loops) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [prof-spock/FluidSynthPlugin](https://github.com/prof-spock/FluidSynthPlugin) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — FluidSynth SoundFont2 wrapper plugin
 
 ## Download (Linux & macOS CLAP)
 
